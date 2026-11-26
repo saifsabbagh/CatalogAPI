@@ -101,3 +101,5 @@ app.MapDelete("/api/products/{id:int}", async (int id, AppDbContext db) =>
 // Test des pull requests !!!
 
 app.Run();
+
+public partial class Program { }
